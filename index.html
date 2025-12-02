@@ -32,8 +32,8 @@
 
   .pad-wrap{
     position:relative;
-    width:1000px;      /* 디자인 기준 */
-    max-width:95vw;    /* 화면보다 크지 않게 */
+    width:1000px;   
+    max-width:95vw;   
   }
 
   .pad-outline{
@@ -53,7 +53,6 @@
     z-index:1;
   }
 
-  /* 🔹 기본(데스크탑) – 네가 처음 맞춘 px 그대로 */
   .heart-area{
     position:absolute;
     top:80px;
@@ -94,7 +93,6 @@
     to{ top:120%; }
   }
 
-  /* 🔹 화면이 좁아질 때(폰)만 위치를 비율로 재조정 */
   @media (max-width: 900px){
     .pad-wrap{
       width:100%;
@@ -102,7 +100,7 @@
     }
 
     .heart-area{
-      top:8%;         /* 대략 원래 비율 맞춰서 */
+      top:8%;        
       left:10%;
       width:80%;
       height:84%;
@@ -111,7 +109,7 @@
     .heart-button{
       bottom:20%;
       left:32%;
-      transform:translateX(0) scale(0.9);  /* 살짝 작게 */
+      transform:translateX(0) scale(0.9); 
     }
   }
 
